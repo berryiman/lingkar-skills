@@ -1,0 +1,18 @@
+{
+  "name": "lingkar-skills",
+  "owner": {
+    "name": "Lingkar.AI",
+    "url": "https://lingkar.ai"
+  },
+  "description": "Skill Claude untuk UMKM Indonesia dari Lingkar.AI: branding, marketing, dan automation yang praktis dan Indonesia-first.",
+  "plugins": [
+    {
+      "name": "lingkar-brand",
+      "source": "./plugins/lingkar-brand",
+      "description": "Branding ringkas untuk UMKM Indonesia. Riset brand pakai data marketplace yang sudah ada, tanpa tools mahal atau riset berminggu-minggu.",
+      "version": "1.0.0",
+      "category": "brand",
+      "keywords": ["umkm", "brand", "branding", "indonesia", "marketplace"]
+    }
+  ]
+}

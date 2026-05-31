@@ -1,0 +1,12 @@
+{
+  "name": "lingkar-brand",
+  "description": "Branding ringkas untuk UMKM Indonesia. Riset brand pakai data marketplace yang sudah ada, tanpa tools mahal atau riset berminggu-minggu.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Lingkar.AI",
+    "url": "https://lingkar.ai"
+  },
+  "homepage": "https://lingkar.ai",
+  "license": "MIT",
+  "keywords": ["umkm", "brand", "branding", "indonesia", "marketplace"]
+}
