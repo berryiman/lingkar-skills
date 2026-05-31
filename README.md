@@ -14,7 +14,7 @@ Branding ringkas untuk UMKM. Skill di dalamnya:
 ### Claude Code (CLI)
 
 ```
-/plugin marketplace add berryiman/lingkar-skills
+/plugin marketplace add lingkar-ai/lingkar-skills
 /plugin install lingkar-brand@lingkar-skills
 ```
 
@@ -22,7 +22,7 @@ Branding ringkas untuk UMKM. Skill di dalamnya:
 
 1. Buka tab **Cowork** → **Customize** (sidebar)
 2. Tab **Plugins** → bagian **Personal plugins** → klik **"+"** → **Add marketplace**
-3. Masukin `berryiman/lingkar-skills`, lalu Sync
+3. Masukin `lingkar-ai/lingkar-skills`, lalu Sync
 4. Install plugin `lingkar-brand`
 
 ## Struktur repo
